@@ -1,0 +1,10 @@
+.footer {
+  background: #003366;
+  color: white !important;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+footer:hover{
+    color: white !important;
+}

@@ -1,0 +1,437 @@
+/* .home-page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Hero section */
+/* .hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #007bff, #3399ff);
+  color: white;
+  border-radius: 10px;
+  animation: fadeIn 1s forwards;
+  transition: transform 0.4s ease;
+} */
+
+/* Hover animation on hero */
+/* .hero:hover {
+  transform: scale(1.02);
+} */
+
+/* Fade-in animation for sections */
+/* .fade-in {
+  margin-bottom: 60px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+} */
+
+/* Section hover lift */
+/* .fade-in:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+} */
+
+/* Animation */
+/* @keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+} */ 
+
+
+
+/* --- Home Page Container --- */
+/* .home-page {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #002b5b;
+} */
+
+/* --- Hero Section --- */
+/* .hero {
+  text-align: center;
+  background: linear-gradient(135deg, #007bff, #3399ff);
+  color: white;
+  padding: 100px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  animation: fadeIn 1s ease-out forwards;
+  position: relative;
+  overflow: hidden;
+} */
+
+/* Light animated shine */
+/* .hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.3), transparent);
+  animation: shine 5s infinite;
+}
+
+@keyframes shine {
+  0% {
+    left: -100%;
+  }
+  50% {
+    left: 100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ffffff, #cce5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  animation: textGlow 2s infinite alternate;
+}
+
+@keyframes textGlow {
+  from {
+    text-shadow: 0 0 5px #fff, 0 0 10px #66b3ff;
+  }
+  to {
+    text-shadow: 0 0 10px #99ccff, 0 0 15px #cce5ff;
+  }
+}
+
+.hero p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+} */
+
+/* --- Fade-in sections --- */
+/* .fade-in {
+  margin-bottom: 60px;
+  padding: 25px 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  opacity: 0;
+  transform: translateY(25px);
+  animation: fadeInUp 0.8s forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fade-in:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px rgba(0, 123, 255, 0.2);
+} */
+
+/* Section titles */
+/* .fade-in h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.fade-in p {
+  color: #333;
+  line-height: 1.6;
+} */
+
+/* --- Animations --- */
+/* @keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} */
+
+
+
+
+
+
+
+
+
+/* 🌐 General Styles */
+/* .home-page {
+  font-family: "Poppins", sans-serif;
+  color: #012b5b;
+  background: linear-gradient(180deg, #f8fbff 0%, #e6f1ff 100%);
+  padding: 60px 20px;
+} */
+
+/* 🌟 HERO SECTION */
+/* .hero {
+  text-align: center;
+  padding: 120px 30px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 123, 255, 0.1);
+  margin-bottom: 70px;
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 1s ease-out forwards;
+} */
+
+/* Animated floating shapes */
+/* .hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.4;
+  animation: float 6s infinite ease-in-out;
+} */
+
+/* .hero::before {
+  width: 300px;
+  height: 300px;
+  background: #66b3ff;
+  top: -80px;
+  left: -120px;
+} */
+
+/* .hero::after {
+  width: 250px;
+  height: 250px;
+  background: #99ccff;
+  bottom: -100px;
+  right: -100px;
+} */
+
+/* @keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(20px); }
+} */
+
+/* Hero Title */
+/* .hero h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 123, 255, 0.3);
+  margin-bottom: 10px;
+} */
+
+/* Hero Subtitle */
+/* .hero p {
+  font-size: 1.3rem;
+  color: #ffffff;
+  opacity: 0.9;
+  font-weight: 500;
+} */
+
+/* ✨ Fade-in Section Cards */
+/* .fade-in {
+  background: white;
+  margin: 40px auto;
+  padding: 30px 25px;
+  border-radius: 15px;
+  max-width: 950px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transform: translateY(30px);
+  opacity: 0;
+  animation: fadeUp 1s forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+} */
+
+/* .fade-in:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.15);
+} */
+
+/* Section Headings */
+/* .fade-in h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.fade-in p {
+  color: #333;
+  line-height: 1.7;
+  font-size: 1rem;
+} */
+
+/* Animations */
+/* @keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+} */
+
+/* Responsive */
+/* @media (max-width: 768px) {
+  .hero {
+    padding: 80px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .fade-in {
+    padding: 25px 15px;
+  }
+} */
+
+/* LOADING SCREEN */
+/* LOADING SCREEN */
+.loading-screen {
+  position: fixed;         /* stays on top of everything */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  color: #007bff;
+  font-family: "Poppins", sans-serif;
+  gap: 20px;
+  z-index: 9999;           /* covers header & footer */
+}
+
+.loader {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #007bff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+.home-page {
+  font-family: "Poppins", sans-serif;
+  color: #012b5b;
+  background: #f5f9ff;
+  padding: 50px 20px;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #007bff, #00aaff);
+  color: white;
+  border-radius: 20px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 20px rgba(0, 123, 255, 0.2);
+}
+
+/* CARD CONTAINER */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+/* COMMON CARD STYLES */
+.card {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  border-left: 5px solid transparent;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.15);
+}
+
+/* INDIVIDUAL THEMES */
+.mission {
+  border-left-color: #007bff;
+  background: #eaf3ff;
+}
+
+.choose-us {
+  border-left-color: #00aaff;
+}
+
+.expertise {
+  border-left-color: #3399ff;
+  background: #f0f7ff;
+}
+
+.success {
+  border-left-color: #0056d6;
+}
+
+.join {
+  background: #007bff;
+  color: white;
+}
+
+.vision {
+  border-left-color: #00c6ff;
+  background: #e6f3ff;
+}
+
+/* ANIMATION */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    padding: 80px 15px;
+  }
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}

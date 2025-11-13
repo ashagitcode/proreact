@@ -1,0 +1,6 @@
+.main-content {
+  padding-top: 80px;
+  min-height: 100vh;
+  background-color: white;
+  transition: all 0.3s ease;
+}
